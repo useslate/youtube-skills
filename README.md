@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.jpg" width="100%" alt="Turn Claude Code into your YouTube team. Six mannequins, one per skill, holding a magnifying glass, a picture frame, a stopwatch, a typewriter, a film camera and a falling graph.">
+  <img src="assets/hero.jpg" width="100%" alt="YouTube Skills. Six mannequins finish a giant red sign that spells the name, each with the tool of their job: a magnifying glass, a picture frame, a stopwatch, a typewriter, a film camera and headphones.">
 </p>
 
 <h1 align="center">YouTube skills for Claude Code and Codex</h1>
