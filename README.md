@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.jpg" width="100%" alt="YouTube Skills. Six mannequins finish a giant red sign that spells the name, each with the tool of their job: a magnifying glass, a picture frame, a stopwatch, a typewriter, a film camera and headphones.">
+  <img src="assets/hero.jpg" width="100%" alt="YouTube Skills. Six mannequins finish a giant sign that spells the name, each with the tool of their job: a magnifying glass, a picture frame, a stopwatch, a typewriter, a film camera and headphones.">
 </p>
 
 <h1 align="center">YouTube skills for Claude Code and Codex</h1>
@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="#the-team"><img alt="6 skills" src="https://img.shields.io/badge/skills-6-ffc21a?style=for-the-badge&labelColor=0e0c0b"></a>
-  <a href="#install"><img alt="Works with Claude Code" src="https://img.shields.io/badge/Claude_Code-works-ffc21a?style=for-the-badge&labelColor=0e0c0b"></a>
-  <a href="#install"><img alt="Works with Codex" src="https://img.shields.io/badge/Codex-works-ffc21a?style=for-the-badge&labelColor=0e0c0b"></a>
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-ffc21a?style=for-the-badge&labelColor=0e0c0b"></a>
+  <a href="#the-team"><img alt="6 skills" src="https://img.shields.io/badge/skills-6-a44a26?style=for-the-badge&labelColor=1a1614"></a>
+  <a href="#install"><img alt="Works with Claude Code" src="https://img.shields.io/badge/Claude_Code-works-a44a26?style=for-the-badge&labelColor=1a1614"></a>
+  <a href="#install"><img alt="Works with Codex" src="https://img.shields.io/badge/Codex-works-a44a26?style=for-the-badge&labelColor=1a1614"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-a44a26?style=for-the-badge&labelColor=1a1614"></a>
 </p>
 
 ## Install
