@@ -1,0 +1,10 @@
+{
+  "name": "youtube-skills",
+  "description": "Six skills for making YouTube videos: outliers, titles and thumbnails, hooks, scripts, shot lists and retention.",
+  "version": "1.0.0",
+  "author": { "name": "Slate for YouTube", "url": "https://useslate.app" },
+  "homepage": "https://github.com/useslate/youtube-skills",
+  "repository": "https://github.com/useslate/youtube-skills",
+  "license": "MIT",
+  "keywords": ["youtube", "youtube-automation", "scriptwriting", "thumbnails", "creators"]
+}

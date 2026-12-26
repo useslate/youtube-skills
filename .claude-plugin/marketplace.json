@@ -1,0 +1,11 @@
+{
+  "name": "useslate",
+  "owner": { "name": "Slate for YouTube", "email": "hello@useslate.app" },
+  "plugins": [
+    {
+      "name": "youtube-skills",
+      "source": "./",
+      "description": "Six skills for making YouTube videos: outliers, titles and thumbnails, hooks, scripts, shot lists and retention."
+    }
+  ]
+}
